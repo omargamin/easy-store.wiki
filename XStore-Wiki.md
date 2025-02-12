@@ -1,35 +1,35 @@
-# XStore Wiki
+# ويكي XStore
 
-## Overview
-X Store is a next-generation gaming store application that provides an interactive and immersive experience for users. With an intuitive user interface, users can easily browse and purchase their favorite games.
+## نظرة عامة
+X Store هو تطبيق متجر ألعاب من الجيل التالي يوفر تجربة تفاعلية وغامرة للمستخدمين. بواجهة مستخدم بديهية، يمكن للمستخدمين تصفح وشراء ألعابهم المفضلة بسهولة.
 
-## Technologies Used
-- **WPF**: For the user interface, providing a rich and responsive desktop experience.
-- **C#**: The core programming language used for logic and functionality.
-- **.NET Framework**: To build the application and manage various resources and features.
+## التقنيات المستخدمة
+- **WPF**: لإنشاء واجهة المستخدم، مما يوفر تجربة سطح مكتب غنية ومتجاوبة.
+- **C#**: اللغة الأساسية المستخدمة في المنطق والوظائف.
+- **.NET Framework**: لبناء التطبيق وإدارة الموارد والميزات المختلفة.
 
-## Compatibility
-- X Store is compatible with Windows operating systems.
+## التوافق
+- X Store متوافق مع أنظمة تشغيل **Windows**.
 
-## Future Updates
-- More features and updates will be added to improve user experience, including multi-platform support and AI-driven recommendations.
+## التحديثات المستقبلية
+- سيتم إضافة المزيد من الميزات والتحديثات لتحسين تجربة المستخدم، بما في ذلك دعم الأنظمة متعددة المنصات والتوصيات المدعومة بالذكاء الاصطناعي.
 
-## License
-X Store is licensed under the **GNU General Public License (GPL) Version 3**.
+## الترخيص
+X Store مرخص تحت **رخصة جنو العمومية (GPL) الإصدار 3**.
 
-### GPL License Details
-**GENERAL PUBLIC LICENSE (GPL) Version 3, 29 June 2025**
+### تفاصيل رخصة GPL
+**رخصة جنو العمومية (GPL) الإصدار 3، 29 يونيو 2025**
 
-**Copyright (C) [2025] OmarDEV**  
-- Free Software Foundation  
+**حقوق النشر (C) [2025] OmarDEV**  
+- مؤسسة البرمجيات الحرة  
   [https://www.gnu.org/](https://www.gnu.org/)  
-- This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
-- This program is distributed in the hope that it will be useful, but **WITHOUT ANY WARRANTY**; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
-- You should have received a copy of the GNU General Public License along with this program. If not, see [https://www.gnu.org/licenses/](https://www.gnu.org/licenses/).
+- هذا البرنامج هو برمجيات حرة: يمكنك إعادة توزيعه و/أو تعديله بموجب شروط رخصة جنو العمومية كما نشرتها مؤسسة البرمجيات الحرة، إما الإصدار 3 من الرخصة، أو (حسب اختيارك) أي إصدار لاحق.
+- يتم توزيع هذا البرنامج على أمل أن يكون مفيدًا، ولكن **بدون أي ضمان**؛ حتى بدون الضمان الضمني لقابلية التسويق أو الملاءمة لغرض معين. راجع رخصة جنو العمومية لمزيد من التفاصيل.
+- يجب أن تكون قد استلمت نسخة من رخصة جنو العمومية مع هذا البرنامج. إن لم يكن كذلك، راجع [https://www.gnu.org/licenses/](https://www.gnu.org/licenses/).
 
 ---
 
-## Manifest File (manifest.yaml)
+## ملف المانيفست (manifest.yaml)
 ```yaml
 Id: OmarDEV.XStore
 Name: X Store
@@ -37,9 +37,8 @@ OldName: easy-store
 Version: 1.0.0
 Publisher: OmarDEV
 Description: >
-  X Store is a next-generation gaming store application that provides an
-  interactive and immersive experience for users. With an intuitive user
-  interface, users can easily browse and purchase their favorite games.
+  X Store هو تطبيق متجر ألعاب من الجيل التالي يوفر تجربة تفاعلية وغامرة للمستخدمين.
+  بواجهة مستخدم بديهية، يمكن للمستخدمين تصفح وشراء ألعابهم المفضلة بسهولة.
 Homepage: https://omargaming.pro/x-store/
 License: GPL-3.0
 InstallerType: application
@@ -48,6 +47,6 @@ Installers:
     Url: https://omargaming.pro/downloads/XStore%20Setup.zip
     Filename: Easy Store.application
     Notes: >
-      "Easy Store.application" is the setup file for X Store.
-      Do not delete the "Application Files" folder inside the ZIP, as it is
-      very important for running the program.
+      "Easy Store.application" هو ملف التثبيت لـ X Store.
+      لا تحذف مجلد "Application Files" داخل ملف ZIP، لأنه مهم جدًا لتشغيل البرنامج.
+```
